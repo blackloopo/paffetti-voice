@@ -3,11 +3,15 @@ name: Windows build + installer
 on:
   push:
     branches: [ main ]
-    paths-ignore: [ 'builds/**' ]
+    paths-ignore: [ 'builds/**', 'logs/**' ]
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: windows-build
+  cancel-in-progress: true
 
 jobs:
   windows:
@@ -20,10 +24,16 @@ jobs:
         run: git clone --depth 1 --branch 8.0.10 https://github.com/juce-framework/JUCE.git JUCE
 
       - name: Configure
-        run: cmake -B build -G "Visual Studio 17 2022" -A x64 -DJUCE_DIR="${{ github.workspace }}/JUCE" -DPV_COPY_AFTER_BUILD=OFF
+        shell: pwsh
+        run: |
+          cmake -B build -G "Visual Studio 17 2022" -A x64 -DJUCE_DIR="${{ github.workspace }}/JUCE" -DPV_COPY_AFTER_BUILD=OFF 2>&1 | Tee-Object -FilePath log-configure.txt
+          if ($LASTEXITCODE -ne 0) { exit 1 }
 
       - name: Build
-        run: cmake --build build --config Release --parallel 4
+        shell: pwsh
+        run: |
+          cmake --build build --config Release --parallel 4 -- /v:minimal /clp:ErrorsOnly 2>&1 | Tee-Object -FilePath log-build.txt
+          if ($LASTEXITCODE -ne 0) { exit 1 }
 
       - name: Test with pluginval (also opens the interface)
         continue-on-error: true
@@ -60,6 +70,18 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git add builds
           git commit -m "Windows installer" || echo "nothing to commit"
+          git push
+
+      - name: Save the error logs (only if something failed)
+        if: failure()
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force logs | Out-Null
+          Copy-Item log-*.txt logs\ -ErrorAction SilentlyContinue
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -f logs
+          git commit -m "Windows build logs (failed)" || echo "nothing"
           git push
 
       - uses: actions/upload-artifact@v4
