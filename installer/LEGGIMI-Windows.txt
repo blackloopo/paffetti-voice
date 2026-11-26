@@ -1,0 +1,17 @@
+PAFFETTI VOICE per Windows - Black Loops
+
+Il plugin viene installato come VST3 nella cartella standard:
+C:\Program Files\Common Files\VST3\Paffetti Voice.vst3
+Ableton Live, FL Studio, Cubase, Bitwig, Reaper... lo trovano da soli
+(in Live: Preferences > Plug-ins > Rescan, poi Plug-ins > Black Loops).
+
+VOCI
+Su Windows il plugin usa le voci Microsoft gia' installate (Zira e David in
+inglese). Per avere piu' voci e piu' accenti (italiano Elsa, inglese UK Hazel,
+brasiliano Maria, giapponese Haruka, francese, spagnolo, tedesco...):
+Impostazioni > Ora e lingua > Voce > Aggiungi voci
+(Settings > Time & language > Speech > Add voices), poi riapri il programma.
+Se un preset chiede una voce che non c'e', usa la piu' vicina installata.
+
+Le voci del Mac (Serena, Samantha, Fred, Zarvox...) non esistono su Windows:
+i preset usano le voci Microsoft equivalenti, quindi il suono e' diverso dal Mac.

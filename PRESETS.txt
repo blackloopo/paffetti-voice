@@ -1,0 +1,231 @@
+PAFFETTI VOICE - FACTORY PRESETS (181)
+
+
+SEXY UK
+-------
+001  Velvet Serena
+002  Kate After Hours
+003  Stephanie Low Light
+004  Martha Silk
+005  London Midnight
+006  Mayfair Whisper
+007  Soho Lounge
+008  Highland Honey
+009  Dublin Velvet
+010  Sydney Sunset
+011  Cape Town Smoke
+012  Brit Pop Diva
+013  Posh Purr
+014  Tea Room Tease
+015  Bond Girl Intro
+
+SEXY US
+-------
+016  Samantha Satin
+017  Ava Late Night
+018  Allison Silk
+019  Zoe Low Down
+020  Susan Smoke
+021  Victoria Velour
+022  Nicky Neon
+023  Hollywood Purr
+024  Miami Night Call
+025  Chicago Basement
+026  Detroit Afterparty
+027  NYC Garage Diva
+028  Radio Sweetheart
+029  Pillow Talk
+030  Valley Breathy
+
+SEXY ITALIANA
+-------------
+031  Federica Notte
+032  Alice Vellutata
+033  Paola Seta
+034  Roma Mezzanotte
+035  Milano Lounge
+036  Riviera Sussurro
+037  Diva Anni 80
+038  Toscana Miele
+039  Napoli Fumo
+040  Italo Disco Queen
+041  Cinema Italiano
+042  Fusa Romane
+
+INTERNATIONAL
+-------------
+043  Paris Velours
+044  Montreal Soie
+045  Rive Gauche
+046  Madrid Terciopelo
+047  Ciudad de Mexico
+048  Ibiza Sunrise
+049  Berlin Samt
+050  Berlin Basement
+051  Rio Veludo
+052  Lisboa Noite
+053  Tokyo Neon
+054  Moscow Frost
+055  Athens Moon
+056  Amsterdam Mist
+057  Stockholm Snow
+058  Seoul Silk
+
+JAPANESE
+--------
+059  Tokyo Midnight
+060  Kyoto Silk
+061  Shibuya Whisper
+062  City Pop Diva
+063  Ginza Lounge
+064  Akihabara 8-Bit
+065  Neo Tokyo Android
+066  Osaka Disco Vocoder
+067  Otoya Robot
+068  Kabukicho Dub
+
+JAMAICAN
+--------
+069  Kingston Queen
+070  Kingston Don
+071  Yard Gyal Whisper
+072  Sound System MC
+073  Dub Siren Lady
+074  Rockers Deejay
+075  Dancehall Robot
+076  Roots Sistren
+077  Steppers Echo Man
+078  Lovers Rock Lady
+
+ACCENTS
+-------
+079  Rio Accent (F)
+080  Rio Accent (M)
+081  Italian Accent (F)
+082  Italian Accent (M)
+083  French Accent (F)
+084  French Accent (M)
+085  Spanish Accent (F)
+086  Mexican Accent (F)
+087  German Accent (F)
+088  German Robot Accent
+089  Tokyo English (F)
+090  Bombay Accent (F)
+091  Bombay Accent (M)
+092  Dublin Accent
+093  Glasgow Accent
+094  Sydney Accent (M)
+
+WHISPER
+-------
+095  Pure Whisper
+096  Ear Whisper UK
+097  Ear Whisper US
+098  Sussurro Italiano
+099  Chuchotement
+100  Ghost Breath
+101  Secret Message
+102  Night Breath Dub
+103  Phone Whisper
+104  Breathy Robot
+
+ROBOT CLASSICS
+--------------
+105  Man Machine
+106  Autobahn Unit
+107  Computer World
+108  Numbers Station
+109  Pocket Calculator
+110  Showroom Dummy
+111  Radioactivity
+112  Trinoid Choir
+113  Zarvox Prime
+114  Albert Android
+115  Female Unit 01
+116  Female Unit 02
+117  Unita Femminile
+118  Tour Robot
+119  Model Android
+
+DISCO VOCODER
+-------------
+120  Munich Machine
+121  Midnight Express
+122  Chase Vox
+123  Electric Dreams
+124  Silver Disco
+125  Love To Love Bot
+126  Space Disco
+127  Discoteca Robot
+128  Hot Stuff Vox
+129  E-Minor Machine
+130  Munich Strings Vox
+131  Euro Disco Siren
+
+SPEAK AND SPELL
+---------------
+132  Spell This
+133  Toy Teacher
+134  8-Bit Lady
+135  Cartridge Girl
+136  Bambola 8-Bit
+137  Arcade Announcer
+138  Broken Toy
+139  Lo-Fi Love Note
+
+TALKBOX FUNK
+------------
+140  Talkbox Classic
+141  West Coast Box
+142  Funk Lady Box
+143  Roller Disco Box
+144  Talkbox Italiano
+145  Slow Jam Box
+146  Boogie Box
+
+FRENCH TOUCH TUNE
+-----------------
+147  Robot Rock Tune
+148  Filter House Diva
+149  Discovery Vox
+150  Harder Better Bot
+151  Paris Tune
+152  Auto Diva
+153  Chrome Choir
+
+SCI-FI
+------
+154  Exterminate
+155  Mothership
+156  Cyborg Queen
+157  Android Nurse
+158  Dystopia Announcement
+159  Space Station Lady
+160  Metal Throat
+161  Replicant
+
+HOUSE THROWS
+------------
+162  Deep House Tease
+163  Garage Vox Throw
+164  Warehouse Call
+165  Jack Your Body
+166  Tech House Hook
+167  Sunrise Terrace
+168  Pista Italiana
+169  Minimal Mouth
+170  Classic Piano House Diva
+171  Acid Whisper
+
+DUB ECHOES
+----------
+172  Basement Dub Siren
+173  Echo Chamber Lady
+174  Rhythm Dub Voice
+175  Dub Techno Ghost
+176  Steppers Robot
+177  Eco Romano
+178  Spring Tank Diva
+179  Infinite Echo
+180  Lo-Fi Dub Plate
+181  Night Bus Dub
